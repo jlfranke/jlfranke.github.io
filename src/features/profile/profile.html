@@ -1,0 +1,68 @@
+@if (profile(); as profile) {
+  <div class="flex flex-row flex-wrap gap-y-5 w-full justify-around">
+    <div class="card bg-base-100 w-[65%] shadow-sm">
+      <div class="card-body">
+        <div class="card-title flex flex-row gap-5">
+          <div class="avatar">
+            <div class="w-36 rounded-xl">
+              <img alt="Profile picture" src="./assets/profile.png" />
+            </div>
+          </div>
+          <h2 class="flex flex-col">
+            <span class="text-secondary text-6xl">{{ profile.name }}</span>
+            <span class="text-4xl">{{ profile.header }}</span>
+          </h2>
+        </div>
+        <p class="text-lg">
+          {{ profile.intro }}
+        </p>
+      </div>
+    </div>
+    <div class="card bg-base-100 w-[30%] min-w-[385px] shadow-sm">
+      <div class="card-body">
+        <h2 class="card-title text-3xl text-secondary">Contact Information</h2>
+        <div class="flex flex-col gap-y-3 text-xl">
+          <span><i class="fa-solid fa-at"></i>: {{ profile.contactInfo.email }}</span>
+          <span><i class="fa-solid fa-location-dot"></i>: {{ profile.contactInfo.address }}</span>
+          <span>
+            <i class="fa-brands fa-square-linkedin"></i>:
+            <a
+              href="{{ 'https://' + profile.contactInfo.linkedIn }}"
+              target="_blank"
+              class="hover:link-accent cursor-pointer"
+              >{{ profile.contactInfo.linkedIn }}</a
+            >
+          </span>
+          <span>
+            <i class="fa-brands fa-github"></i>:
+            <a
+              href="{{ 'https://' + profile.contactInfo.gitHub }}"
+              target="_blank"
+              class="hover:link-accent cursor-pointer"
+              >{{ profile.contactInfo.gitHub }}</a
+            >
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="flex justify-around mt-5">
+    <div class="card bg-base-100 w-[95%] shadow-sm">
+      <div class="card-body">
+        <h2 class="card-title text-3xl text-secondary">Hobbies</h2>
+        <div class="text-lg">
+          If I'm not developing web applications, you can probably catch me:
+          <ul class="list-disc">
+            @for (hobby of profile.hobbies; track $index) {
+              <li class="ml-5">{{ hobby }}</li>
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+} @else {
+  <div class="flex items-center justify-center w-full h-full">
+    <span class="loading loading-spinner loading-xl text-secondary"></span>
+  </div>
+}

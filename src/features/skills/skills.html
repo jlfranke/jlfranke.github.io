@@ -1,0 +1,66 @@
+@if (skills(); as skills) {
+  <div class="flex flex-wrap w-full justify-around gap-y-8">
+    @if (skills.technical; as techincal) {
+      <div class="card card-border bg-base-100 shadow-sm w-[45%]">
+        <div class="card-body">
+          <h2 class="card-title text-2xl text-secondary mb-3">Programming Skills</h2>
+          <div class="flex flex-wrap gap-10 gap-y-5">
+            @for (skill of techincal.programming; track $index) {
+              <p>{{ skill }}</p>
+            }
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-border bg-base-100 shadow-sm w-[45%]">
+        <div class="card-body">
+          <h2 class="card-title text-2xl text-secondary mb-3">Databases</h2>
+          <div class="flex flex-wrap gap-10 gap-y-5">
+            @for (skill of techincal.database; track $index) {
+              <p>{{ skill }}</p>
+            }
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-border bg-base-100 shadow-sm w-[45%]">
+        <div class="card-body">
+          <h2 class="card-title text-2xl text-secondary mb-3">Version Controls</h2>
+          <div class="flex flex-wrap gap-10 gap-y-5">
+            @for (skill of techincal.versionControl; track $index) {
+              <p>{{ skill }}</p>
+            }
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-border bg-base-100 shadow-sm w-[45%]">
+        <div class="card-body">
+          <h2 class="card-title text-2xl text-secondary mb-3">Applications</h2>
+          <div class="flex flex-wrap gap-10 gap-y-5">
+            @for (skill of techincal.applications; track $index) {
+              <p>{{ skill }}</p>
+            }
+          </div>
+        </div>
+      </div>
+    }
+
+    @if (skills.miscellaneous; as miscellaneous) {
+      <div class="card card-border bg-base-100 shadow-sm w-[45%]">
+        <div class="card-body">
+          <h2 class="card-title text-2xl text-secondary mb-3">Miscellaneous Skills</h2>
+          <div class="flex flex-wrap gap-10 gap-y-5">
+            @for (skill of miscellaneous; track $index) {
+              <p>{{ skill }}</p>
+            }
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+} @else {
+  <div class="flex items-center justify-center w-full h-full">
+    <span class="loading loading-spinner loading-xl text-secondary"></span>
+  </div>
+}

@@ -1,0 +1,167 @@
+{
+  "profile": {
+    "name": "Jessica Franke",
+    "header": "Full Stack Software Engineer",
+    "intro": "I am a motivated, organized, and self driven Full Stack Software Engineer with over ten (10) years of experience. I bring expertise in Angular, React, TypeScript, ASP.NET, C#, SQL, and more. My work has centered on designing and maintaining web applications, enhancing user experience, and ensuring secure, optimized code through detailed code reviews.",
+    "hobbies": [
+      "Playing video games",
+      "Crocheting",
+      "Baking",
+      "Scrolling YouTube",
+      "Vending at local markets"
+    ],
+    "contactInfo": {
+      "email": "jessicafranke715@gmail.com",
+      "address": "Harlingen, Texas",
+      "linkedIn": "www.linkedin.com/in/jessica-l-franke",
+      "gitHub": "https://github.com/jlfranke"
+    }
+  },
+  "education": {
+    "university": [
+      {
+        "degree": "Bachelor of Science in Computer Science",
+        "schoolName": "The University of Texas - Pan American",
+        "address": "Edinburg, Texas",
+        "startDate": "August 2012",
+        "endDate": "May 2015",
+        "gpa": "3.76"
+      }
+    ],
+    "professionalDevelopment": [
+      {
+        "title": "The Ultimate React Course 2025: React, Next.js, Redux & More by Jonas Schmedtmann",
+        "site": "Udemy",
+        "completed": "June 2026",
+        "skills": "React (V18 / V19), React Router, Redux, React Hooks, Context API, React Query / Tanstack Query, Tailwind and Next.js",
+        "application": "Built 10 hands-on projects including applications supported with Supabase and deployed with Netlify and Vercel.",
+        "certificate": "The_Ultimate_React_course_2025_Franke_Jessica.pdf"
+      }
+    ]
+  },
+  "skills": {
+    "technical": {
+      "programming": [
+        "HTML",
+        "CSS / SCSS",
+        "JavaScript",
+        "TypeScript",
+        "Angular",
+        "React",
+        "JQuery",
+        "Redux",
+        "NgRx",
+        "Next.js",
+        "Bootstrap",
+        "Tailwind",
+        "Kendo UI",
+        "RESTful APIs",
+        "PHP",
+        "C++",
+        "C#",
+        ".NET",
+        "EntityFramework",
+        "SSRS",
+        "Vite",
+        "Azure CI/CD"
+      ],
+      "database": ["Relational databases including MySQL and SQL", "Supabase"],
+      "versionControl": ["Git", "GitHub", "Azure Repos", "TFS"],
+      "applications": ["Visual Studio", "Visual Code", "Azure DevOps", "Jira"]
+    },
+    "miscellaneous": [
+      "Self-starter",
+      "Good with time management",
+      "Detail oriented",
+      "Prioritization",
+      "Work well within a team or independently",
+      "Dependable",
+      "Leadership",
+      "Mentor"
+    ]
+  },
+  "workExperience": [
+    {
+      "company": "DataLogic Software Inc",
+      "location": "Harlingen, TX",
+      "position": [
+        {
+          "title": "Full Stack Developer",
+          "startDate": "November 2018",
+          "endDate": "April 2026"
+        },
+        {
+          "title": "Software Development Team Lead",
+          "startDate": "May 2022",
+          "endDate": "April 2026"
+        }
+      ],
+      "responsibilities": [
+        "Built 7 Healthcare single-page web applications for DataLogic using Angular with Redux, Typescript, Javascript, NgRx, Bootstrap, Kendo UI, Asp.NET, C#, EntityFramework, SQL and SSRS for reports.",
+        "Designed and implemented various new features and maintained, updated, and optimized existing UI, API, and database functionality to improve stability and performance.",
+        "Reviewed features and provided recommendations for enhancements for a better user experience.",
+        "Led teams of up to 10 developers on several projects, coordinating and assigning tasks to fellow developers.",
+        "Performed code reviews for all developers and projects, ensuring code followed best practices for optimization and security.",
+        "Trained and mentored new and junior developers, onboarding them to the applications, team practices, and development workflow.",
+        "Built and deployed 7 of the applications for production releases.",
+        "Maintained the Azure DevOps system used for tracking and assigning development tasks across 6 projects.",
+        "Updated and maintained the Azure CI/CD release pipelines for 5 of the applications.",
+        "Coordinated feature delivery with the Director of Development, Product Owner, and other stakeholders across several projects.",
+        "Coordinated with 5 other departments to collect and distribute updates and information on feature development from planning through implementation and release, ensuring cross‑team alignment.",
+        "Created documentation for features in 4 of the applications to be used by all departments of the company.",
+        "Created onboarding guides for the team which covered building release packages and managing backlogs, used by all team members."
+      ]
+    },
+    {
+      "company": "HomePik Inc / Nice Idea Media",
+      "location": "New York, NY",
+      "position": [
+        {
+          "title": "Web Developer Intern",
+          "startDate": "September 2015",
+          "endDate": "October 2018"
+        },
+        { "title": "Project Manager", "startDate": "July 2016", "endDate": "October 2018" }
+      ],
+      "responsibilities": [
+        "Built Nice Idea Media's real estate search site HomePik.com with a team of three to five interns.",
+        "Designed HomePik with the following languages and frameworks: HTML, JavaScript, JQuery, ReactJS with Flux, BootStrap, PHP, MySQL and CSS",
+        "Managed version control for HomePik using Git and GitHub among the developers.",
+        "Supervised and assisted 3 other interns.",
+        "Relayed project updates and technical notes to the project manager.",
+        "Participated in cross‑functional conference calls with graphic design and potential API developers responsible for other parts of HomePik.com.",
+        "Provided documents for testing, database information, and site maps to all essential personnel.",
+        "Prepared and maintained various documentation deliverables for other interns to onboard and reference.",
+        "Researched email services, a programming application and an automatic testing system and produced research briefs for the project manager.",
+        "Contributed design input on updates to existing features and proposals for future features to be added.",
+        "Distributed assignments among the team of developers",
+        "Communicated directly with the owners of the site on a daily basis to report progress and resolve issues.",
+        "Reviewed the site and delivered weekly assessments and updates on site progress to site owners",
+        "Tested, interviewed and hired 2 new programmers to the team."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "The Wild Oasis (Hotel Access)",
+      "description": "Main project in Jonas Schmedtmann's Ultimate React course. Built with React Query and Supabase. (Note: credentials needed to access site. Creds are created by existing users.)",
+      "type": "Website",
+      "url": "https://the-wild-oasis-jf.netlify.app/login",
+      "repository": "https://github.com/jlfranke/the-wild-oasis"
+    },
+    {
+      "title": "The Wild Oasis (Guest Access)",
+      "description": "Final project in Jonas Schmedtmann's Ultimate React course. Built with Next.js, Tailwind and Supabase.",
+      "type": "Website",
+      "url": "https://the-wild-oasis-guest-website.vercel.app/",
+      "repository": "https://github.com/jlfranke/the-wild-oasis-guest-website"
+    },
+    {
+      "title": "Wordle",
+      "description": "Wordle game built using React and Tailwind",
+      "type": "Game",
+      "url": "https://jlfranke.github.io/wordle/",
+      "repository": "https://github.com/jlfranke/wordle"
+    }
+  ]
+}

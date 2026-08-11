@@ -1,0 +1,46 @@
+@if (projects(); as projects) {
+  <div class="flex flex-row flex-wrap gap-y-5 justify-around w-full">
+    @for (project of projects; track $index) {
+      <div class="card bg-base-100 w-[45%] shadow-sm">
+        <div class="card-body">
+          <h2 class="card-title text-2xl text-secondary">{{ project.title }}</h2>
+          <div class="flex flex-row gap-5">
+            <a
+              href="{{ project.url }}"
+              target="_blank"
+              class="link-primary text-lg hover:link-accent cursor-pointer"
+              >View {{ project.type }}</a
+            >
+            <a
+              href="{{ project.repository }}"
+              target="_blank"
+              class="link-primary text-lg hover:link-accent cursor-pointer"
+              >View Repository</a
+            >
+          </div>
+          <p class="text-lg">{{ project.description }}</p>
+        </div>
+      </div>
+    }
+
+    <div class="aura text-secondary w-[45%]">
+      <div class="card bg-base-100 text-base-content h-full">
+        <div class="card-body">
+          <p class="text-2xl text-center flex items-center">
+            Additional project repositories available on &nbsp;
+            <a
+              href="{{ contactInfo()?.gitHub }}"
+              target="_blank"
+              class="link-accent hover:underline cursor-pointer"
+              >GitHub</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+} @else {
+  <div class="flex items-center justify-center w-full h-full">
+    <span class="loading loading-spinner loading-xl text-secondary"></span>
+  </div>
+}

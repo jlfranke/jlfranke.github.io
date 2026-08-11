@@ -1,0 +1,56 @@
+@if (education(); as education) {
+  <div class="flex flex-row w-full justify-around">
+    @if (education.university; as universities) {
+      <div class="card card-border bg-base-100 shadow-sm">
+        <div class="card-body">
+          <h2 class="card-title text-4xl text-secondary">University Education</h2>
+          <div class="flex flex-col gap-y-8">
+            @for (university of universities; track $index) {
+              <div class="flex flex-col gap-y-0.5">
+                <span class="text-xl font-bold">{{ university.degree }}</span>
+                <span>{{ university.schoolName }}</span>
+                <span>{{ university.address }}</span>
+                <span>{{ university.startDate }} - {{ university.endDate }}</span>
+                <span>{{ university.gpa }}</span>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+
+  <div class="flex flex-row w-full justify-around mt-5">
+    @if (education.professionalDevelopment; as professionalDevelopment) {
+      <div class="card card-border bg-base-100 shadow-sm">
+        <div class="card-body">
+          <h2 class="card-title text-4xl text-secondary">Professional Development</h2>
+          <div class="flex flex-col gap-y-8">
+            @for (course of professionalDevelopment; track $index) {
+              <div class="flex flex-col gap-y-0.5">
+                <p class="text-xl font-bold">{{ course.title }} - {{ course.site }}</p>
+                <p><span class="font-bold">Completed: </span>{{ course.completed }}</p>
+                <p><span class="font-bold">Key Skills: </span>{{ course.skills }}</p>
+                <p>
+                  <span class="font-bold">Practical Application: </span>{{ course.application }}
+                </p>
+                <p>
+                  <a
+                    href="{{ 'assets/certs/' + course.certificate }}"
+                    target="_blank"
+                    class="link-accent cursor-pointer hover:underline"
+                    >View Certificate</a
+                  >
+                </p>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+} @else {
+  <div class="flex items-center justify-center w-full h-full">
+    <span class="loading loading-spinner loading-xl text-secondary"></span>
+  </div>
+}
