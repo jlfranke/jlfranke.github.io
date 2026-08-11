@@ -3,10 +3,12 @@
 }
 
 <div
-  [class.mt-24]="router.url !== '/'"
+  [class.md:mt-24]="router.url !== '/'"
+  [class.mt-60]="router.url !== '/'"
   [class.container]="router.url !== '/'"
   [class.mx-auto]="router.url !== '/'"
-  class="h-[81dvh] overflow-auto"
+  [class.h-[81dvh]]="router.url !== '/'"
+  [class.overflow-auto]="router.url !== '/'"
 >
   <router-outlet />
 </div>
