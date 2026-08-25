@@ -36,6 +36,22 @@
         "skills": "React (V18 / V19), React Router, Redux, React Hooks, Context API, React Query / Tanstack Query, Tailwind and Next.js",
         "application": "Built 10 hands-on projects including applications supported with Supabase and deployed with Netlify and Vercel.",
         "certificate": "The_Ultimate_React_course_2025_Franke_Jessica.pdf"
+      },
+      {
+        "title": "Build an app with ASPNET Core and Angular from scratch by Neil Cummings",
+        "site": "Udemy",
+        "completed": "August 2026",
+        "skills": "Angular (V22), ASP.Net Core, SignalR, JWT Authentication, Tailwind and Daisy UI",
+        "application": "Built 1 hands-on project supported with SQL Server and deployed with Azure Services.",
+        "certificate": "Angular_and_ASPNet_course_2026_Franke_Jessica.pdf"
+      },
+      {
+        "title": "AI For Developers With GitHub Copilot, Cursor AI and ChatGPT",
+        "site": "Udemy",
+        "completed": "August 2026",
+        "skills": "GitHub Copilot, Cursor AI and ChatGPT",
+        "application": "Learned the fundamentals and how to incorporate GitHub Copilot, Cursor AI and ChatGPT into the development workflow.",
+        "certificate": "AI_For_Developers_course_2026_Franke_Jessica.pdf"
       }
     ]
   },
@@ -155,6 +171,13 @@
       "type": "Website",
       "url": "https://the-wild-oasis-guest-website.vercel.app/",
       "repository": "https://github.com/jlfranke/the-wild-oasis-guest-website"
+    },
+    {
+      "title": "Dating App",
+      "description": "Main project in Neil Cummings' ASP.NET Core and Angular course. Built with ASP.NET, Angular, SignalR, Tailwind, Daisy UI and SQL Lite (swapped to SQL Server in production).",
+      "type": "Website",
+      "url": "https://dating-app-jf-fjg8a5abgfaqgab9.centralus-01.azurewebsites.net/",
+      "repository": "https://github.com/jlfranke/datingapp"
     },
     {
       "title": "Wordle",
