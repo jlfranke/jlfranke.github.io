@@ -79,11 +79,12 @@
         "EntityFramework",
         "SSRS",
         "Vite",
-        "Azure CI/CD"
+        "Azure CI/CD",
+        "Azure Deployment"
       ],
-      "database": ["Relational databases including MySQL and SQL", "Supabase"],
+      "database": ["Relational databases including MySQL and SQL", "Supabase", "SQLite"],
       "versionControl": ["Git", "GitHub", "Azure Repos", "TFS"],
-      "applications": ["Visual Studio", "Visual Code", "Azure DevOps", "Jira"]
+      "applications": ["Visual Studio", "Visual Code", "Azure DevOps", "Jira", "Docker"]
     },
     "miscellaneous": [
       "Self-starter",
